@@ -1,0 +1,5 @@
+export const FETCH_TOKEN = 'FETCH_TOKEN' as const;
+export const FETCH_TOKEN_SUCCESS = 'FETCH_TOKEN_SUCCESS' as const;
+export const FETCH_TOKEN_ERROR = 'FETCH_TOKEN_ERROR' as const;
+export const FETCH_TOKEN_REQUEST = 'FETCH_TOKEN_REQUEST' as const;
+export const FETCH_TOKEN_COOKIES_REQUEST = 'FETCH_TOKEN_COOKIES_REQUEST' as const;
